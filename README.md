@@ -150,13 +150,6 @@ My focus is on strengthening my fundamentals through consistent learning, practi
   />
 </p>
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/zainab-naeem-20/zainab-naeem-20/output/activity-graph.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
-</p>
 ---
 
 ## 📫 Let's Connect
