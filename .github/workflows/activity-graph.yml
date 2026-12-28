@@ -1,0 +1,29 @@
+name: Update Activity Graph
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate Activity Graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          username: zainab-naeem-20
+          bg_color: "241A29"
+          color: "FFF7FA"
+          line: "C99AAF"
+          point: "E8C8D5"
+          area: true
+          area_color: "8B647A"
+          hide_border: true
+          custom_title: "Zainab Naeem's Contribution Graph"
+          file_name: activity-graph.svg
+          branch: output
