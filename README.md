@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="zainab-github-final (1).gif" alt="Zainab Naeem coding banner" width="90%"/>
+  <img src="zainab-github-final (1).gif" alt="Zainab Naeem coding banner" width="100%"/>
 </p>
 
 <div align="center">
