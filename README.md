@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:241A29,45:8B647A,75:C99AAF,100:E8C8D5&height=170&section=header&text=Zainab%20Naeem&fontSize=38&fontColor=FFF7FA&fontAlignY=38" width="100%" alt="Zainab Naeem"/>
@@ -119,6 +120,18 @@ My focus is on strengthening my fundamentals through consistent learning, practi
 
 ---
 
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img
+    src="https://gitshine.com/trophy?username=zainab-naeem-20&theme=onedark&no-frame=true&no-bg=true&column=6"
+    alt="GitHub Trophies"
+    width="80%"
+  />
+</p>
+
+---
+
 ## 📊 GitHub Overview
 
 <p align="center">
@@ -131,6 +144,15 @@ My focus is on strengthening my fundamentals through consistent learning, practi
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=zainab-naeem-20&layout=compact&theme=dark&hide_border=true"
     alt="Most Used Languages"
     width="38%"
+  />
+</p>
+
+<!-- Contribution Activity Graph -->
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=zainab-naeem-20&bg_color=241A29&color=E8C8D5&line=C99AAF&point=E8C8D5&area=true&hide_border=true"
+    alt="GitHub Contribution Activity Graph"
+    width="70%"
   />
 </p>
 
@@ -180,4 +202,3 @@ My focus is on strengthening my fundamentals through consistent learning, practi
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8C8D5,45:C99AAF,75:8B647A,100:241A29&height=110&section=footer" width="100%" alt="Soft Mauve Footer"/>
 
 </div>
-
