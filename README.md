@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="zainab-github-final.gif" alt="Zainab Naeem coding banner" width="100%"/>
+  <img src="zainab-github-final.gif" alt="Zainab Naeem coding banner" width="90%"/>
 </p>
 
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=35&pause=1000&color=E9D5FF&center=true&vCenter=true&repeat=true&lines=Frontend+Developer;Software+Engineering+Student" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Cursive&weight=600&size=24&pause=1000&color=E9D5FF&center=true&vCenter=true&repeat=true&lines=Frontend+Developer;Software+Engineering+Student" alt="Typing SVG" />
 </a>
 
 *Learning with purpose. Building with creativity. Growing one project at a time.* 💜
