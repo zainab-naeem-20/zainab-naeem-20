@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="zainab-github-final.gif" alt="Zainab Naeem coding banner" width="100%"/>
+</p>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:241A29,45:8B647A,75:C99AAF,100:E8C8D5&height=170&section=header&text=Zainab%20Naeem&fontSize=38&fontColor=FFF7FA&fontAlignY=38" width="100%" alt="Zainab Naeem"/>
