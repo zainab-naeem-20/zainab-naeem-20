@@ -1,16 +1,17 @@
 <p align="center">
   <img src="zainab-github-final.gif" alt="Zainab Naeem coding banner" width="100%"/>
 </p>
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:241A29,45:8B647A,75:C99AAF,100:E8C8D5&height=170&section=header&text=Zainab%20Naeem&fontSize=38&fontColor=FFF7FA&fontAlignY=38" width="100%" alt="Zainab Naeem"/>
-
-### Software Engineering Student · Frontend Developer
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=35&pause=1000&color=E9D5FF&center=true&vCenter=true&repeat=true&lines=Frontend+Developer;Software+Engineering+Student" alt="Typing SVG" />
+</a>
 
 *Learning with purpose. Building with creativity. Growing one project at a time.* 💜
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-3A2938?style=flat-square&logo=linkedin&logoColor=E8C8D5)](https://www.linkedin.com/in/zainab-naeem-1ab38a312/)
-[![Email](https://img.shields.io/badge/Email-3A2938?style=flat-square&logo=gmail&logoColor=E8C8D5)](mailto:zainabnaeem405@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3B1261?style=flat-square&logo=linkedin&logoColor=E9D5FF)](https://www.linkedin.com/in/zainab-naeem-1ab38a312/)
+[![Email](https://img.shields.io/badge/Email-3B1261?style=flat-square&logo=gmail&logoColor=E9D5FF)](mailto:zainabnaeem405@gmail.com)
 
 </div>
 
@@ -61,11 +62,9 @@ I'm learning how frontend interfaces communicate with backend services through A
 
 ### 🌐 Frontend Development
 
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap" alt="HTML CSS JavaScript Tailwind CSS Bootstrap"/>
 </p>
-
 
 ### 💡 Programming & Database
 
@@ -138,12 +137,12 @@ My focus is on strengthening my fundamentals through consistent learning, practi
 
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=zainab-naeem-20&show_icons=true&theme=dark&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=zainab-naeem-20&show_icons=true&theme=radical&hide_border=true&bg_color=1A0B2E&title_color=E9D5FF&icon_color=C084FC&text_color=F3E8FF"
     alt="GitHub Stats"
     width="38%"
   />
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=zainab-naeem-20&layout=compact&theme=dark&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=zainab-naeem-20&layout=compact&hide_border=true&bg_color=1A0B2E&title_color=E9D5FF&text_color=F3E8FF"
     alt="Most Used Languages"
     width="38%"
   />
@@ -152,7 +151,7 @@ My focus is on strengthening my fundamentals through consistent learning, practi
 <!-- Contribution Activity Graph -->
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=zainab-naeem-20&bg_color=241A29&color=E8C8D5&line=C99AAF&point=E8C8D5&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=zainab-naeem-20&bg_color=1A0B2E&color=E9D5FF&line=A855F7&point=F3E8FF&area=true&area_color=6B21A8&hide_border=true"
     alt="GitHub Contribution Activity Graph"
     width="70%"
   />
@@ -160,7 +159,7 @@ My focus is on strengthening my fundamentals through consistent learning, practi
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=zainab-naeem-20&hide_border=true&background=241A29&ring=C99AAF&fire=E8C8D5&currStreakLabel=E8C8D5&sideLabels=F2E7EC&dates=C7B8C2&sideNums=F2E7EC&currStreakNum=F2E7EC"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=zainab-naeem-20&hide_border=true&background=1A0B2E&ring=A855F7&fire=E9D5FF&currStreakLabel=E9D5FF&sideLabels=F3E8FF&dates=D8B4FE&sideNums=F3E8FF&currStreakNum=F3E8FF"
     alt="GitHub Contribution Streak"
     width="50%"
   />
@@ -180,27 +179,22 @@ My focus is on strengthening my fundamentals through consistent learning, practi
 
 <p align="center">
   <a href="https://www.linkedin.com/in/zainab-naeem-1ab38a312/">
-    <img src="https://img.shields.io/badge/LinkedIn-3A2938?style=for-the-badge&logo=linkedin&logoColor=E8C8D5" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-3B1261?style=for-the-badge&logo=linkedin&logoColor=E9D5FF" alt="LinkedIn"/>
   </a>
   &nbsp;
   <a href="mailto:zainabnaeem405@gmail.com">
-    <img src="https://img.shields.io/badge/Email-3A2938?style=for-the-badge&logo=gmail&logoColor=E8C8D5" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-3B1261?style=for-the-badge&logo=gmail&logoColor=E9D5FF" alt="Email"/>
   </a>
 </p>
 
 <p align="center">
-<img src="https://hits.sh/github.com/zainab-naeem-20.svg?label=Profile%20Views&color=171020&logo=github" alt="Profile Views"/>
+  <img src="https://hits.sh/github.com/zainab-naeem-20.svg?label=Profile%20Views&color=5B1B99&logo=github" alt="Profile Views"/>
 </p>
 
 <p align="center">
   Feel free to reach out for collaboration, ideas, or a friendly tech discussion.
 </p>
 
-
-<div align="center">
-
-*Keep Learning · Keep Building · Keep Growing* 🌷
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8C8D5,45:C99AAF,75:8B647A,100:241A29&height=110&section=footer" width="100%" alt="Soft Mauve Footer"/>
-
-</div>
+<p align="center">
+  <i>Keep Learning · Keep Building · Keep Growing</i> 🌷
+</p>
